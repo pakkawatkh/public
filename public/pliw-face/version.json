@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.0",
-  "releaseDate": "2026-11-27",
+  "latestVersion": "1.0.1",
+  "releaseDate": "2026-12-02",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-face/pliw-face.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-face/",
-  "releaseNotes": "Initial release with on-device Apple Neural Engine face recognition, 17-angle circular enrollment, anti-spoofing liveness modes, and Dynamic Island / Notch Wings Lock Screen HUD."
+  "releaseNotes": "v1.0.1: Updated app icon with the new unified Pliw Orbit L·i brand badge."
 }

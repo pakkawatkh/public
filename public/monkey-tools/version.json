@@ -1,8 +1,8 @@
 {
-  "latestVersion": "2.3.6",
-  "releaseDate": "2026-11-25",
+  "latestVersion": "2.3.7",
+  "releaseDate": "2026-12-02",
   "downloadUrl": "https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/monkey-tools/monkey-tools.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/monkey-tools/",
-  "releaseNotes": "v2.3.6: Added persistent Menu Bar popover matching Pliw Click (stays open when toggling options and closes when clicking outside) and updated auto-updater endpoint URL."
+  "releaseNotes": "v2.3.7: Updated app icon with the new unified Pliw Orbit L·i brand badge."
 }
