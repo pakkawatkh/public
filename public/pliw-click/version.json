@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.4.0",
+  "latestVersion": "1.4.1",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-click/pliw-click-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-click/pliw-click.zip",
-  "releaseNotes": "v1.4.0: Added customizable multi-finger Trackpad Gestures (swipe up/down/left/right, pinch in, spread out, tap) with custom keyboard shortcuts, built-in actions, and per-app scoping.",
-  "publishedAt": "2026-12-04T13:10:00Z"
+  "releaseNotes": "v1.4.1: Added Desktop/Space switching actions (Ctrl+Left/Right), a one-click 4-Finger macOS Preset, and selective system gesture suppression.",
+  "publishedAt": "2026-12-04T13:21:00Z"
 }
