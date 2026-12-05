@@ -1,0 +1,11 @@
+---
+import AppDetailLayout from '../../layouts/AppDetailLayout.astro';
+import PliwLoaderPreview from '../../components/previews/PliwLoaderPreview';
+import { getAppBySlug } from '../../data/apps';
+
+const app = getAppBySlug('pliw-loader');
+---
+
+<AppDetailLayout app={app}>
+  <PliwLoaderPreview client:load mode="full" />
+</AppDetailLayout>

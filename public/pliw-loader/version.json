@@ -1,0 +1,8 @@
+{
+  "latestVersion": "1.0.0",
+  "releaseDate": "2026-12-06",
+  "downloadUrl": "https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg",
+  "zipUrl": "https://pakkawatkh.github.io/public/pliw-loader/PliwLoader.zip",
+  "pageUrl": "https://pakkawatkh.github.io/public/pliw-loader/",
+  "releaseNotes": "Initial release with multi-segment HTTP acceleration, resumable checkpoints, bundled yt-dlp and ffmpeg, floating progress window with live speed limiter, and Chromium MV3 companion extension."
+}

@@ -5,6 +5,7 @@ import { PliwClickPreview } from './previews/PliwClickPreview';
 import { PliwCollagePreview } from './previews/PliwCollagePreview';
 import { PliwFacePreview } from './previews/PliwFacePreview';
 import { PliwMixPreview } from './previews/PliwMixPreview';
+import { PliwLoaderPreview } from './previews/PliwLoaderPreview';
 import { PliwScrollPreview } from './previews/PliwScrollPreview';
 import { PliwGeoPreview } from './previews/PliwGeoPreview';
 
@@ -41,6 +42,8 @@ function CompactPreviewSwitch({ slug }: { slug: AppSlug }) {
       return <PliwFacePreview mode="compact" />;
     case 'pliw-mix':
       return <PliwMixPreview mode="compact" />;
+    case 'pliw-loader':
+      return <PliwLoaderPreview mode="compact" />;
     case 'pliw-scroll':
       return <PliwScrollPreview mode="compact" />;
     case 'pliw-geo':

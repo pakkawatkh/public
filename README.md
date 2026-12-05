@@ -14,6 +14,7 @@
 | **Pliw Collage** | macOS 13.0+ | `v3.1.3` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
 | **Pliw Face** | macOS 13.0+ | `v1.0.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.0.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
+| **PliwLoader** | macOS 13.0+ | `v1.0.0` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
 | **Pliw Scroll** | Chrome / Brave / Edge | `v1.2.2` | [ZIP (61 KB)](https://pakkawatkh.github.io/public/pliw-scroll/pliw-scroll-v1.2.2.zip) | [Website](https://pakkawatkh.github.io/public/pliw-scroll/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Geo** | Chrome / Brave / Edge | `v1.1.2` | [ZIP (32 KB)](https://pakkawatkh.github.io/public/pliw-geo/pliw-geo-v1.1.2.zip) | [Website](https://pakkawatkh.github.io/public/pliw-geo/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 
@@ -32,6 +33,10 @@
 ### Pliw Mix (`v1.0.0`)
 - **Overview:** Native macOS 14.2+ Menu Bar per-app audio mixer with volume control, mute, per-app output routing via Core Audio Process Taps, and automatic browser helper grouping.
 - **Interactive Preview:** [Pliw Mix Audio Mixer Preview](https://pakkawatkh.github.io/public/pliw-mix/#preview)
+
+### PliwLoader (`v1.0.0`)
+- **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, bundled `yt-dlp` and `ffmpeg` for 4K video and MP3 extraction, floating progress window with live speed limiter, and a companion Chromium MV3 extension ([Extension ZIP (39 KB)](https://pakkawatkh.github.io/public/pliw-loader/pliw-loader-ext-v1.0.0.zip)).
+- **Interactive Preview:** [PliwLoader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
 ### Pliw Click (`v1.3.4`)
 - **Overview:** Windows-style browser autoscroll with a compact `28pt` frosted-glass 360° orb, 2–10 finger Trackpad middle-click & tap, full Middle-Drag, Thai/English UI, and floating glass update toast.
@@ -59,6 +64,7 @@
    xattr -cr "/Applications/Pliw Collage.app"
    xattr -cr "/Applications/Pliw Face.app"
    xattr -cr "/Applications/Pliw Mix.app"
+   xattr -cr "/Applications/PliwLoader.app"
    ```
 4. **Accessibility Permission** *(required for `Monkey Tools`, `Pliw Click`, and `Pliw Face`)*:
    - Enable the app in **System Settings → Privacy & Security → Accessibility**.
