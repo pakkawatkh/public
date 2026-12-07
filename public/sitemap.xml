@@ -38,7 +38,13 @@
   </url>
   <url>
     <loc>https://pakkawatkh.github.io/public/pliw-loader/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://pakkawatkh.github.io/public/pliw-loader-ext/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>

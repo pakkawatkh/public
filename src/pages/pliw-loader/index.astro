@@ -4,8 +4,40 @@ import PliwLoaderPreview from '../../components/previews/PliwLoaderPreview';
 import { getAppBySlug } from '../../data/apps';
 
 const app = getAppBySlug('pliw-loader');
+const ext = getAppBySlug('pliw-loader-ext');
 ---
 
 <AppDetailLayout app={app}>
   <PliwLoaderPreview client:load mode="full" />
+
+  <div
+    style="margin-top: 20px; padding: 16px 20px; border-radius: 14px; border: 1px solid var(--border, #e2e8f0); background: var(--surface, #f8fafc); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;"
+  >
+    <div style="display: flex; align-items: center; gap: 12px;">
+      <img
+        src={ext.iconUrl}
+        alt="Pliw Loader Extension Icon"
+        width="44"
+        height="44"
+        style="border-radius: 10px;"
+      />
+      <div>
+        <div style="font-size: 15px; font-weight: 700; color: var(--text, #0f172a);">
+          Companion Browser Extension ({ext.versionTag})
+        </div>
+        <div style="font-size: 13px; color: var(--text-muted, #64748b);">
+          Adds a draggable floating download button with pre-fetched resolutions in Chrome, Brave, and Edge.
+        </div>
+      </div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+      <a href={ext.pageUrl} class="btn btn-secondary">
+        Extension Details →
+      </a>
+      <a href={ext.downloadUrl} download class="btn btn-primary">
+        Download Extension ZIP ({ext.fileSize})
+      </a>
+    </div>
+  </div>
 </AppDetailLayout>

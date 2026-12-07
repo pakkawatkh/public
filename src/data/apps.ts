@@ -474,6 +474,52 @@ const APP_SPECS: StaticAppSpec[] = [
     }),
   },
   {
+    slug: 'pliw-loader-ext',
+    name: 'Pliw Loader Extension',
+    category: 'extension',
+    platformLabel: 'Chrome · Brave · Edge',
+    compatibilityPill: 'Chrome · Brave · Edge (Manifest V3)',
+    footerPlatform: 'Chrome / Brave / Edge',
+    description:
+      'Companion extension for Pliw Loader with a draggable floating download button, instant pre-fetched video qualities, and browser download handoff.',
+    seoTitle: 'Pliw Loader Extension — Browser Video Catcher for Pliw Loader',
+    seoDescription:
+      'Manifest V3 Chromium extension for Pliw Loader featuring a draggable floating download pill, pre-fetched 4K/1080p/MP3 qualities, and automatic download handoff.',
+    githubUrl: 'https://github.com/pakkawatkh/Pliw-Extension',
+    iconRelPath: 'pliw-loader-ext/assets/icon128.png',
+    bundleOrFolderName: 'pliw-loader',
+    requiresAccessibility: false,
+    theme: {
+      accent: '#2563eb',
+      accent2: '#0ea5e9',
+      accentSoft: '#eff6ff',
+      accentBorder: '#bfdbfe',
+      glowRgb: '37, 99, 235',
+      badgeBg: '#eff6ff',
+      badgeColor: '#1d4ed8',
+      badgeBorder: '#bfdbfe',
+    },
+    buildQuickInstall: (downloadFilename) => ({
+      packageLabel: downloadFilename,
+      bundleOrFolderName: 'pliw-loader',
+      requiresAccessibility: false,
+      steps: [
+        {
+          text: `Download and unzip ${downloadFilename} (requires the Pliw Loader macOS app running on your Mac).`,
+        },
+        {
+          text: 'Open chrome://extensions/ (or brave://extensions/ / edge://extensions/) and enable Developer mode.',
+          codeHighlight: 'chrome://extensions/',
+          copyValue: 'chrome://extensions/',
+        },
+        {
+          text: 'Click Load unpacked and select the unzipped pliw-loader folder.',
+          codeHighlight: 'pliw-loader',
+        },
+      ],
+    }),
+  },
+  {
     slug: 'pliw-scroll',
     name: 'Pliw Scroll',
     category: 'extension',
