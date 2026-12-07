@@ -289,20 +289,20 @@ const APP_SPECS: StaticAppSpec[] = [
   },
   {
     slug: 'pliw-pad',
-    name: 'PliwPad',
+    name: 'Pliw Pad',
     category: 'app',
     platformLabel: 'macOS 13.0+',
     compatibilityPill: 'macOS 13.0+ (Apple Silicon & Intel)',
     footerPlatform: 'macOS 13.0+',
     description:
-      '4-edge MacBook trackpad sliders with independent 1- and 2-finger controls, multi-finger middle-click, and browser autoscroll.',
-    seoTitle: 'PliwPad — Trackpad Edge Sliders, Middle-Click & Autoscroll for macOS',
+      '4-edge MacBook trackpad sliders with independent 1- and 2-finger controls, cursor lock, multi-finger middle-click, and browser autoscroll.',
+    seoTitle: 'Pliw Pad — Trackpad Edge Sliders, Middle-Click & Autoscroll for macOS',
     seoDescription:
-      '4-edge MacBook trackpad sliders with independent 1- and 2-finger controls, multi-finger middle-click, and browser autoscroll for macOS.',
+      '4-edge MacBook trackpad sliders with independent 1- and 2-finger controls, cursor lock, multi-finger middle-click, and browser autoscroll for macOS.',
     githubUrl: 'https://github.com/pakkawatkh/Pliw-Pad',
     iconRelPath: 'pliw-pad/assets/icon.png',
-    bundleOrFolderName: 'PliwPad.app',
-    gatekeeperCommand: 'xattr -cr "/Applications/PliwPad.app"',
+    bundleOrFolderName: 'Pliw Pad.app',
+    gatekeeperCommand: 'xattr -cr "/Applications/Pliw Pad.app"',
     requiresAccessibility: true,
     theme: {
       accent: '#06b6d4',
@@ -316,19 +316,19 @@ const APP_SPECS: StaticAppSpec[] = [
     },
     buildQuickInstall: (downloadFilename) => ({
       packageLabel: downloadFilename,
-      bundleOrFolderName: 'PliwPad.app',
-      gatekeeperCommand: 'xattr -cr "/Applications/PliwPad.app"',
+      bundleOrFolderName: 'Pliw Pad.app',
+      gatekeeperCommand: 'xattr -cr "/Applications/Pliw Pad.app"',
       requiresAccessibility: true,
       steps: [
         {
-          text: `Open ${downloadFilename} and drag PliwPad.app to Applications.`,
+          text: `Open ${downloadFilename} and drag Pliw Pad.app to Applications.`,
         },
         {
           text: 'If blocked by Gatekeeper, allow in System Settings → Privacy & Security or run:',
-          terminalCommand: 'xattr -cr "/Applications/PliwPad.app"',
+          terminalCommand: 'xattr -cr "/Applications/Pliw Pad.app"',
         },
         {
-          text: 'Enable PliwPad in System Settings → Privacy & Security → Accessibility.',
+          text: 'Enable Pliw Pad in System Settings → Privacy & Security → Accessibility.',
         },
       ],
     }),

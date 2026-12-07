@@ -53,7 +53,7 @@ export interface QuickInstallStep {
 
 export interface AppQuickInstall {
   packageLabel: string;        // e.g. "monkey-tools-Installer.dmg" or "pliw-scroll-v1.2.2.zip"
-  bundleOrFolderName: string;  // e.g. "monkey-tools.app", "PliwPad.app", "pliw-scroll"
+  bundleOrFolderName: string;  // e.g. "monkey-tools.app", "Pliw Pad.app", "pliw-scroll"
   gatekeeperCommand?: string;  // macOS only
   requiresAccessibility: boolean;
   steps: QuickInstallStep[];
