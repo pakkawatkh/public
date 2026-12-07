@@ -10,13 +10,13 @@ const errors = [];
 const requiredRoutes = [
   'index.html',
   'monkey-tools/index.html',
-  'pliw-click/index.html',
+  'pliw-pad/index.html',
   'pliw-collage/index.html',
   'pliw-scroll/index.html',
   'pliw-geo/index.html',
 ];
 
-const macApps = ['monkey-tools', 'pliw-click', 'pliw-collage'];
+const macApps = ['monkey-tools', 'pliw-pad', 'pliw-collage'];
 const extensions = ['pliw-scroll', 'pliw-geo'];
 
 if (!fs.existsSync(distDir)) {

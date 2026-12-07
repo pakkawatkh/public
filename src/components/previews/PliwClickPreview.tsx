@@ -88,7 +88,7 @@ export function PliwClickPreview({ mode = 'full' }: PliwClickPreviewProps) {
           <span className={`${styles.pvDot} ${styles.pvDotMin}`} />
           <span className={`${styles.pvDot} ${styles.pvDotMax}`} />
         </div>
-        <span className={styles.pvBarTitle}>Pliw Click · 360° Autoscroll</span>
+        <span className={styles.pvBarTitle}>PliwPad · Edge Sliders & 360° Autoscroll</span>
         <span className={`${styles.statusBadge} ${styles.tabular}`}>{fingers} Fingers</span>
       </div>
 

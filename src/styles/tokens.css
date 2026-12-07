@@ -27,7 +27,7 @@
   --glow-rgb: 2, 132, 199;
 }
 
-[data-app='pliw-click'] {
+[data-app='pliw-pad'] {
   --accent: #06b6d4;
   --accent-2: #2563eb;
   --accent-soft: #ecfeff;

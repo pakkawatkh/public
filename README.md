@@ -10,7 +10,7 @@
 | App / Extension | Platform | Latest Version | Download | Live Page | Source Code |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | **Monkey Tools** | macOS 13.0+ | `v2.3.6` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/monkey-tools/) | [GitHub](https://github.com/pakkawatkh/Monkey-Tools) |
-| **Pliw Click** | macOS 13.0+ | `v1.3.4` | [DMG (2.1 MB)](https://pakkawatkh.github.io/public/pliw-click/pliw-click-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-click/) | [GitHub](https://github.com/pakkawatkh/Pliw-Click) |
+| **PliwPad** | macOS 13.0+ | `v2.0.0` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
 | **Pliw Collage** | macOS 13.0+ | `v3.1.3` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
 | **Pliw Face** | macOS 13.0+ | `v1.0.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.0.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
@@ -38,9 +38,9 @@
 - **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, bundled `yt-dlp` and `ffmpeg` for 4K video and MP3 extraction, floating progress window with live speed limiter, and a companion Chromium MV3 extension ([Extension ZIP (39 KB)](https://pakkawatkh.github.io/public/pliw-loader/pliw-loader-ext-v1.0.0.zip)).
 - **Interactive Preview:** [PliwLoader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
-### Pliw Click (`v1.3.4`)
-- **Overview:** Windows-style browser autoscroll with a compact `28pt` frosted-glass 360° orb, 2–10 finger Trackpad middle-click & tap, full Middle-Drag, Thai/English UI, and floating glass update toast.
-- **Interactive Preview:** [360° Orb Preview](https://pakkawatkh.github.io/public/pliw-click/#preview)
+### PliwPad (`v2.0.0`)
+- **Overview:** 4-edge MacBook trackpad sliders with independent 1- and 2-finger controls (volume, screen brightness, keyboard backlight, media tracks, zoom, tab switching, mouse side-button Forward/Back, and custom shortcuts), multi-finger middle-click and middle-drag, browser autoscroll, Thai/English UI, and one-click auto-updates.
+- **Interactive Preview:** [PliwPad Preview](https://pakkawatkh.github.io/public/pliw-pad/#preview)
 
 ### Pliw Collage (`v3.1.3`)
 - **Overview:** Native macOS Video Collage Studio (`9:16`, `4:5`, `1:1`, `16:9`, custom grids up to `6×6`), pan/zoom framing, trim, border/corner styling, per-slot audio, and fast MP4 export.
@@ -54,19 +54,19 @@
 
 ## Installation Guide
 
-### macOS Native Apps (`Monkey Tools`, `Pliw Click`, `Pliw Collage`, `Pliw Face`, `Pliw Mix`)
+### macOS Native Apps (`Monkey Tools`, `PliwPad`, `Pliw Collage`, `Pliw Face`, `Pliw Mix`)
 1. Download the `.dmg` installer from the table above and open it.
-2. Drag the app bundle into your **Applications** folder (`monkey-tools.app`, `Pliw Click.app`, `Pliw Collage.app`, `Pliw Face.app`, or `Pliw Mix.app`).
+2. Drag the app bundle into your **Applications** folder (`monkey-tools.app`, `PliwPad.app`, `Pliw Collage.app`, `Pliw Face.app`, or `Pliw Mix.app`).
 3. **First-time Gatekeeper unblock:** If macOS reports that the developer cannot be verified, allow the app in **System Settings → Privacy & Security → Open Anyway**, or run the corresponding command in Terminal:
    ```bash
    xattr -cr "/Applications/monkey-tools.app"
-   xattr -cr "/Applications/Pliw Click.app"
+   xattr -cr "/Applications/PliwPad.app"
    xattr -cr "/Applications/Pliw Collage.app"
    xattr -cr "/Applications/Pliw Face.app"
    xattr -cr "/Applications/Pliw Mix.app"
    xattr -cr "/Applications/PliwLoader.app"
    ```
-4. **Accessibility Permission** *(required for `Monkey Tools`, `Pliw Click`, and `Pliw Face`)*:
+4. **Accessibility Permission** *(required for `Monkey Tools`, `PliwPad`, and `Pliw Face`)*:
    - Enable the app in **System Settings → Privacy & Security → Accessibility**.
 
 ### Chromium Browser Extensions (`Pliw Scroll`, `Pliw Geo`)

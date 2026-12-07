@@ -36,7 +36,7 @@ function CompactPreviewSwitch({ slug }: { slug: AppSlug }) {
       return <MonkeyToolsPreview mode="compact" />;
     case 'pliw-collage':
       return <PliwCollagePreview mode="compact" />;
-    case 'pliw-click':
+    case 'pliw-pad':
       return <PliwClickPreview mode="compact" />;
     case 'pliw-face':
       return <PliwFacePreview mode="compact" />;

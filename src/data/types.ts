@@ -5,7 +5,7 @@ export type AppCategory = 'app' | 'extension';
 export type AppSlug =
   | 'monkey-tools'
   | 'pliw-collage'
-  | 'pliw-click'
+  | 'pliw-pad'
   | 'pliw-face'
   | 'pliw-mix'
   | 'pliw-loader'
@@ -22,7 +22,7 @@ export interface ReleaseDateVersionJson {
   releaseNotes: string;
 }
 
-/** Exact schema for pliw-click/version.json */
+/** Exact schema for pliw-pad/version.json */
 export interface PublishedAtVersionJson {
   latestVersion: string;
   downloadUrl: string;
@@ -53,7 +53,7 @@ export interface QuickInstallStep {
 
 export interface AppQuickInstall {
   packageLabel: string;        // e.g. "monkey-tools-Installer.dmg" or "pliw-scroll-v1.2.2.zip"
-  bundleOrFolderName: string;  // e.g. "monkey-tools.app", "Pliw Click.app", "pliw-scroll"
+  bundleOrFolderName: string;  // e.g. "monkey-tools.app", "PliwPad.app", "pliw-scroll"
   gatekeeperCommand?: string;  // macOS only
   requiresAccessibility: boolean;
   steps: QuickInstallStep[];
