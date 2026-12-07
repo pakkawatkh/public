@@ -75,9 +75,9 @@ export function PliwLoaderPreview({ mode = 'full' }: PliwLoaderPreviewProps) {
               </svg>
             </div>
             <div>
-              <div style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.15 }}>PliwLoader</div>
+              <div style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.15 }}>Pliw Loader</div>
               <div style={{ fontSize: 10.5, color: 'rgba(255,255,255,0.55)' }}>
-                {paused ? 'Paused — resumable checkpoint saved' : '8x Multi-Segment + yt-dlp'}
+                {paused ? 'Paused — resumable checkpoint saved' : '8x Multi-Segment Accelerator'}
               </div>
             </div>
           </div>

@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.0",
-  "releaseDate": "2026-12-06",
+  "latestVersion": "1.0.1",
+  "releaseDate": "2026-12-08",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-loader/PliwLoader.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-loader/",
-  "releaseNotes": "Initial release with multi-segment HTTP acceleration, resumable checkpoints, bundled yt-dlp and ffmpeg, floating progress window with live speed limiter, and Chromium MV3 companion extension."
+  "releaseNotes": "Card grid layout with video preview thumbnails, circular progress rings, QuickTime-compatible H.264/AAC hardware transcoding for VP9/AV1 MP4s, live speed sparkline Menu Bar popover, file drag-and-drop, pause/cancel controls, and draggable floating browser button."
 }

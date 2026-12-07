@@ -14,7 +14,7 @@
 | **Pliw Collage** | macOS 13.0+ | `v3.1.3` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
 | **Pliw Face** | macOS 13.0+ | `v1.0.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.0.2` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
-| **PliwLoader** | macOS 13.0+ | `v1.0.0` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
+| **Pliw Loader** | macOS 13.0+ | `v1.0.1` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
 | **Pliw Scroll** | Chrome / Brave / Edge | `v1.2.2` | [ZIP (61 KB)](https://pakkawatkh.github.io/public/pliw-scroll/pliw-scroll-v1.2.2.zip) | [Website](https://pakkawatkh.github.io/public/pliw-scroll/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Geo** | Chrome / Brave / Edge | `v1.1.2` | [ZIP (32 KB)](https://pakkawatkh.github.io/public/pliw-geo/pliw-geo-v1.1.2.zip) | [Website](https://pakkawatkh.github.io/public/pliw-geo/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 
@@ -34,9 +34,9 @@
 - **Overview:** Native macOS 14.2+ Menu Bar per-app audio mixer with volume control, mute, per-app output routing via Core Audio Process Taps, and automatic browser helper grouping.
 - **Interactive Preview:** [Pliw Mix Audio Mixer Preview](https://pakkawatkh.github.io/public/pliw-mix/#preview)
 
-### PliwLoader (`v1.0.0`)
-- **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, bundled `yt-dlp` and `ffmpeg` for 4K video and MP3 extraction, floating progress window with live speed limiter, and a companion Chromium MV3 extension ([Extension ZIP (39 KB)](https://pakkawatkh.github.io/public/pliw-loader/pliw-loader-ext-v1.0.0.zip)).
-- **Interactive Preview:** [PliwLoader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
+### Pliw Loader (`v1.0.1`)
+- **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader/pliw-loader-ext-v1.0.1.zip)).
+- **Interactive Preview:** [Pliw Loader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
 ### Pliw Pad (`v2.0.0`)
 - **Overview:** 4-edge MacBook trackpad sliders with independent 1- and 2-finger controls (volume, screen brightness, keyboard backlight, media tracks, zoom, tab switching, mouse side-button Forward/Back, and custom shortcuts), continuous cursor lock, multi-finger middle-click and middle-drag, browser autoscroll, Thai/English UI, and one-click auto-updates.

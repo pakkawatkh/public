@@ -427,7 +427,7 @@ const APP_SPECS: StaticAppSpec[] = [
   },
   {
     slug: 'pliw-loader',
-    name: 'PliwLoader',
+    name: 'Pliw Loader',
     category: 'app',
     platformLabel: 'macOS 13.0+',
     compatibilityPill: 'macOS 13.0+ (Apple Silicon & Intel)',
@@ -436,7 +436,7 @@ const APP_SPECS: StaticAppSpec[] = [
       'High-speed macOS download manager with multi-segment acceleration, pause and resume recovery, 4K video and MP3 downloads, and a floating Chrome button.',
     seoTitle: 'PliwLoader — High-Speed Download Manager & Video Catcher for macOS',
     seoDescription:
-      'Native macOS download manager with 16-connection acceleration, resumable checkpoints, bundled yt-dlp and ffmpeg, live speed limiter, and Chromium extension.',
+      'Native macOS download manager with 16-connection acceleration, resumable checkpoints, 4K video and MP3 downloads, live speed limiter, and Chromium extension.',
     githubUrl: 'https://github.com/pakkawatkh/Pliw-Loader',
     iconRelPath: 'pliw-loader/assets/icon.png',
     bundleOrFolderName: 'PliwLoader.app',
@@ -466,7 +466,7 @@ const APP_SPECS: StaticAppSpec[] = [
           terminalCommand: 'xattr -cr "/Applications/PliwLoader.app"',
         },
         {
-          text: 'Optional: Download the companion Chromium extension (pliw-loader-ext-v1.0.0.zip), unzip it, open chrome://extensions/ with Developer mode enabled, and click Load unpacked.',
+          text: 'Optional: Download the companion Chromium extension (pliw-loader-ext-v1.0.1.zip), unzip it, open chrome://extensions/ with Developer mode enabled, and click Load unpacked.',
           codeHighlight: 'chrome://extensions/',
           copyValue: 'chrome://extensions/',
         },
