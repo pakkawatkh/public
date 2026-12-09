@@ -1,7 +1,9 @@
 {
   "latestVersion": "2.1.0",
+  "releaseDate": "2026-12-09",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
+  "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
   "releaseNotes": "Added Edge Sliders Palm Rejection: filters out accidental palm and heel-of-hand touches using Multitouch contact size geometry (Low / Balanced / Strict sensitivity), ignores non-touch hover stages, and pauses new edge triggers briefly while typing on the keyboard.",
   "publishedAt": "2026-12-09T02:35:00Z"
 }
