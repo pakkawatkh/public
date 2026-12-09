@@ -1,0 +1,11 @@
+---
+import AppDetailLayout from '../../layouts/AppDetailLayout.astro';
+import PliwThermalPreview from '../../components/previews/PliwThermalPreview';
+import { getAppBySlug } from '../../data/apps';
+
+const app = getAppBySlug('pliw-thermal');
+---
+
+<AppDetailLayout app={app}>
+  <PliwThermalPreview client:load mode="full" />
+</AppDetailLayout>

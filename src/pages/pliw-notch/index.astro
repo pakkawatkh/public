@@ -1,0 +1,11 @@
+---
+import AppDetailLayout from '../../layouts/AppDetailLayout.astro';
+import PliwNotchPreview from '../../components/previews/PliwNotchPreview';
+import { getAppBySlug } from '../../data/apps';
+
+const app = getAppBySlug('pliw-notch');
+---
+
+<AppDetailLayout app={app}>
+  <PliwNotchPreview client:load mode="full" />
+</AppDetailLayout>

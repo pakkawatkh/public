@@ -1,0 +1,8 @@
+{
+  "latestVersion": "1.0.0",
+  "releaseDate": "2026-12-09",
+  "downloadUrl": "https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg",
+  "zipUrl": "https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal.zip",
+  "pageUrl": "https://pakkawatkh.github.io/public/pliw-thermal/",
+  "releaseNotes": "Initial release: Native macOS Menu Bar thermal and fan monitor with Yeti mascot mood icon, live CPU/GPU/SSD/Battery SMC sensors, top CPU apps, fan speed presets with auto-restore safety hooks, bilingual Thai/English UI, and one-click auto-updates."
+}

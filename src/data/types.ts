@@ -9,6 +9,8 @@ export type AppSlug =
   | 'pliw-face'
   | 'pliw-mix'
   | 'pliw-loader'
+  | 'pliw-notch'
+  | 'pliw-thermal'
   | 'pliw-loader-ext'
   | 'pliw-scroll'
   | 'pliw-geo';
