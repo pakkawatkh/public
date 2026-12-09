@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { AppEntry, AppSlug } from '../data/types';
 import { MonkeyToolsPreview } from './previews/MonkeyToolsPreview';
-import { PliwClickPreview } from './previews/PliwClickPreview';
+import { PliwPadPreview } from './previews/PliwPadPreview';
 import { PliwCollagePreview } from './previews/PliwCollagePreview';
 import { PliwFacePreview } from './previews/PliwFacePreview';
 import { PliwMixPreview } from './previews/PliwMixPreview';
@@ -38,7 +38,7 @@ function CompactPreviewSwitch({ slug }: { slug: AppSlug }) {
     case 'pliw-collage':
       return <PliwCollagePreview mode="compact" />;
     case 'pliw-pad':
-      return <PliwClickPreview mode="compact" />;
+      return <PliwPadPreview mode="compact" />;
     case 'pliw-face':
       return <PliwFacePreview mode="compact" />;
     case 'pliw-mix':

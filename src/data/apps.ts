@@ -466,7 +466,7 @@ const APP_SPECS: StaticAppSpec[] = [
           terminalCommand: 'xattr -cr "/Applications/PliwLoader.app"',
         },
         {
-          text: 'Optional: Download the companion Chromium extension (pliw-loader-ext-v1.0.1.zip), unzip it, open chrome://extensions/ with Developer mode enabled, and click Load unpacked.',
+          text: 'Optional: Download the companion Pliw Loader Extension ZIP, unzip it, open chrome://extensions/ with Developer mode enabled, and click Load unpacked.',
           codeHighlight: 'chrome://extensions/',
           copyValue: 'chrome://extensions/',
         },

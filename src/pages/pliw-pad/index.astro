@@ -1,11 +1,11 @@
 ---
 import AppDetailLayout from '../../layouts/AppDetailLayout.astro';
-import PliwClickPreview from '../../components/previews/PliwClickPreview';
+import PliwPadPreview from '../../components/previews/PliwPadPreview';
 import { getAppBySlug } from '../../data/apps';
 
 const app = getAppBySlug('pliw-pad');
 ---
 
 <AppDetailLayout app={app}>
-  <PliwClickPreview client:load mode="full" />
+  <PliwPadPreview client:load mode="full" />
 </AppDetailLayout>

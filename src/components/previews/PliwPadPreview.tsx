@@ -3,7 +3,7 @@ import styles from './previews.module.css';
 
 export type PreviewMode = 'compact' | 'full';
 
-export interface PliwClickPreviewProps {
+export interface PliwPadPreviewProps {
   mode?: PreviewMode;
 }
 
@@ -53,7 +53,7 @@ function describeAngle(rad: number): string {
   return '←';
 }
 
-export function PliwClickPreview({ mode = 'full' }: PliwClickPreviewProps) {
+export function PliwPadPreview({ mode = 'full' }: PliwPadPreviewProps) {
   const isCompact = mode === 'compact';
   const [activeTab, setActiveTab] = useState<PreviewTab>('edges');
 
@@ -627,4 +627,4 @@ export function PliwClickPreview({ mode = 'full' }: PliwClickPreviewProps) {
   );
 }
 
-export default PliwClickPreview;
+export default PliwPadPreview;

@@ -9,10 +9,10 @@
 
 | App / Extension | Platform | Latest Version | Download | Live Page | Source Code |
 | :--- | :--- | :---: | :--- | :--- | :--- |
-| **Monkey Tools** | macOS 13.0+ | `v2.3.6` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/monkey-tools/) | [GitHub](https://github.com/pakkawatkh/Monkey-Tools) |
+| **Monkey Tools** | macOS 13.0+ | `v2.3.7` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/monkey-tools/) | [GitHub](https://github.com/pakkawatkh/Monkey-Tools) |
 | **Pliw Pad** | macOS 13.0+ | `v2.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
-| **Pliw Collage** | macOS 13.0+ | `v3.1.3` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
-| **Pliw Face** | macOS 13.0+ | `v1.0.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
+| **Pliw Collage** | macOS 13.0+ | `v3.1.4` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
+| **Pliw Face** | macOS 13.0+ | `v1.0.1` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.0.2` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
 | **Pliw Loader** | macOS 13.0+ | `v1.0.1` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
 | **Pliw Loader Extension** | Chrome / Brave / Edge | `v1.0.1` | [ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip) | [Website](https://pakkawatkh.github.io/public/pliw-loader-ext/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
@@ -23,11 +23,11 @@
 
 ## App Highlights & Previews
 
-### Monkey Tools (`v2.3.6`)
+### Monkey Tools (`v2.3.7`)
 - **Overview:** Clipboard history, offline image OCR (Apple Vision), continuous emoji picker, and smart selection translator.
 - **Interactive Preview:** [Monkey Tools Showcase](https://pakkawatkh.github.io/public/monkey-tools/#preview)
 
-### Pliw Face (`v1.0.0`)
+### Pliw Face (`v1.0.1`)
 - **Overview:** On-device macOS Face Unlock with 17-angle circular enrollment, anti-spoofing liveness modes, and Dynamic Island / Notch Wings Lock Screen HUD.
 - **Interactive Preview:** [Pliw Face HUD Preview](https://pakkawatkh.github.io/public/pliw-face/#preview)
 
@@ -36,14 +36,14 @@
 - **Interactive Preview:** [Pliw Mix Audio Mixer Preview](https://pakkawatkh.github.io/public/pliw-mix/#preview)
 
 ### Pliw Loader (`v1.0.1`)
-- **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader/pliw-loader-ext-v1.0.1.zip)).
+- **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip)).
 - **Interactive Preview:** [Pliw Loader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
 ### Pliw Pad (`v2.1.0`)
 - **Overview:** 4-edge MacBook trackpad sliders with independent 1- and 2-finger controls (volume, screen brightness, keyboard backlight, media tracks, zoom, tab switching, mouse side-button Forward/Back, and custom shortcuts), edge palm rejection with typing cooldown, continuous cursor lock, multi-finger middle-click and middle-drag, browser autoscroll, Thai/English UI, and one-click auto-updates.
 - **Interactive Preview:** [Pliw Pad Preview](https://pakkawatkh.github.io/public/pliw-pad/#preview)
 
-### Pliw Collage (`v3.1.3`)
+### Pliw Collage (`v3.1.4`)
 - **Overview:** Native macOS Video Collage Studio (`9:16`, `4:5`, `1:1`, `16:9`, custom grids up to `6×6`), pan/zoom framing, trim, border/corner styling, per-slot audio, and fast MP4 export.
 - **Interactive Preview:** [Collage Studio Preview](https://pakkawatkh.github.io/public/pliw-collage/#preview)
 
@@ -55,9 +55,9 @@
 
 ## Installation Guide
 
-### macOS Native Apps (`Monkey Tools`, `Pliw Pad`, `Pliw Collage`, `Pliw Face`, `Pliw Mix`)
+### macOS Native Apps (`Monkey Tools`, `Pliw Pad`, `Pliw Collage`, `Pliw Face`, `Pliw Mix`, `Pliw Loader`)
 1. Download the `.dmg` installer from the table above and open it.
-2. Drag the app bundle into your **Applications** folder (`monkey-tools.app`, `Pliw Pad.app`, `Pliw Collage.app`, `Pliw Face.app`, or `Pliw Mix.app`).
+2. Drag the app bundle into your **Applications** folder (`monkey-tools.app`, `Pliw Pad.app`, `Pliw Collage.app`, `Pliw Face.app`, `Pliw Mix.app`, or `PliwLoader.app`).
 3. **First-time Gatekeeper unblock:** If macOS reports that the developer cannot be verified, allow the app in **System Settings → Privacy & Security → Open Anyway**, or run the corresponding command in Terminal:
    ```bash
    xattr -cr "/Applications/monkey-tools.app"
@@ -70,11 +70,11 @@
 4. **Accessibility Permission** *(required for `Monkey Tools`, `Pliw Pad`, and `Pliw Face`)*:
    - Enable the app in **System Settings → Privacy & Security → Accessibility**.
 
-### Chromium Browser Extensions (`Pliw Scroll`, `Pliw Geo`)
+### Chromium Browser Extensions (`Pliw Scroll`, `Pliw Geo`, `Pliw Loader Extension`)
 1. Download the `.zip` archive and unzip it.
 2. Open `chrome://extensions/` (or `brave://extensions/` / `edge://extensions/`).
 3. Turn on **Developer mode** in the top-right corner.
-4. Click **Load unpacked** and select the unzipped extension folder (`pliw-scroll` or `pliw-geo`).
+4. Click **Load unpacked** and select the unzipped extension folder (`pliw-scroll`, `pliw-geo`, or `pliw-loader`).
 
 ---
 
@@ -92,7 +92,7 @@ apps/public/
     ├── styles/                    # Shared design tokens (tokens.css)
     ├── layouts/                   # BaseLayout.astro and AppDetailLayout.astro
     ├── components/                # SiteHeader, SiteFooter, CatalogExplorer, QuickInstall, previews/
-    └── pages/                     # Static routes (/, /monkey-tools/, /pliw-click/, /pliw-collage/, /pliw-scroll/, /pliw-geo/)
+    └── pages/                     # Static routes (/, /about/, /monkey-tools/, /pliw-pad/, /pliw-collage/, /pliw-face/, /pliw-mix/, /pliw-loader/, /pliw-loader-ext/, /pliw-scroll/, /pliw-geo/)
 ```
 
 ### Local Commands

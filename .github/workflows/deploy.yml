@@ -34,6 +34,9 @@ jobs:
       - name: Build Astro site
         run: npm run build
 
+      - name: Verify built portal
+        run: npm run check
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
