@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.1.4",
-  "releaseDate": "2026-12-02",
+  "latestVersion": "3.2.0",
+  "releaseDate": "2026-12-09",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-collage/pliw-collage.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-collage/",
-  "releaseNotes": "v3.1.4: Updated app icon with the new unified Pliw Orbit L·i brand badge."
+  "releaseNotes": "Added Thai/English bilingual UI and backup/rollback one-click updater."
 }

@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.1",
-  "releaseDate": "2026-12-02",
+  "latestVersion": "1.1.0",
+  "releaseDate": "2026-12-09",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-face/pliw-face.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-face/",
-  "releaseNotes": "v1.0.1: Updated app icon with the new unified Pliw Orbit L·i brand badge."
+  "releaseNotes": "Added Thai/English bilingual UI and built-in one-click auto-updater."
 }

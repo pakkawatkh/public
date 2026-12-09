@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.2",
-  "releaseDate": "2026-12-07",
+  "latestVersion": "1.1.0",
+  "releaseDate": "2026-12-09",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-mix/pliw-mix.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-mix/",
-  "releaseNotes": "v1.0.2: Removed the menu bar status button tooltip to fix the macOS floating stuck-tooltip bug when clicking elsewhere."
+  "releaseNotes": "Added Thai/English bilingual UI and built-in one-click auto-updater."
 }

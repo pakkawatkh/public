@@ -1,8 +1,8 @@
 {
-  "latestVersion": "2.3.7",
-  "releaseDate": "2026-12-02",
+  "latestVersion": "2.3.8",
+  "releaseDate": "2026-12-09",
   "downloadUrl": "https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/monkey-tools/monkey-tools.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/monkey-tools/",
-  "releaseNotes": "v2.3.7: Updated app icon with the new unified Pliw Orbit L·i brand badge."
+  "releaseNotes": "Fixed fallback manifest URL and update check completion race condition."
 }
