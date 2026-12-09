@@ -10,7 +10,7 @@
 | App / Extension | Platform | Latest Version | Download | Live Page | Source Code |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | **Monkey Tools** | macOS 13.0+ | `v2.3.6` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/monkey-tools/) | [GitHub](https://github.com/pakkawatkh/Monkey-Tools) |
-| **Pliw Pad** | macOS 13.0+ | `v2.0.0` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
+| **Pliw Pad** | macOS 13.0+ | `v2.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
 | **Pliw Collage** | macOS 13.0+ | `v3.1.3` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
 | **Pliw Face** | macOS 13.0+ | `v1.0.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.0.2` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
@@ -39,8 +39,8 @@
 - **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader/pliw-loader-ext-v1.0.1.zip)).
 - **Interactive Preview:** [Pliw Loader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
-### Pliw Pad (`v2.0.0`)
-- **Overview:** 4-edge MacBook trackpad sliders with independent 1- and 2-finger controls (volume, screen brightness, keyboard backlight, media tracks, zoom, tab switching, mouse side-button Forward/Back, and custom shortcuts), continuous cursor lock, multi-finger middle-click and middle-drag, browser autoscroll, Thai/English UI, and one-click auto-updates.
+### Pliw Pad (`v2.1.0`)
+- **Overview:** 4-edge MacBook trackpad sliders with independent 1- and 2-finger controls (volume, screen brightness, keyboard backlight, media tracks, zoom, tab switching, mouse side-button Forward/Back, and custom shortcuts), edge palm rejection with typing cooldown, continuous cursor lock, multi-finger middle-click and middle-drag, browser autoscroll, Thai/English UI, and one-click auto-updates.
 - **Interactive Preview:** [Pliw Pad Preview](https://pakkawatkh.github.io/public/pliw-pad/#preview)
 
 ### Pliw Collage (`v3.1.3`)
