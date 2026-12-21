@@ -16,7 +16,7 @@
 | **Pliw Mix** | macOS 14.2+ | `v1.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
 | **Pliw Loader** | macOS 13.0+ | `v1.0.2` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
 | **Pliw Notch** | macOS 13.0+ | `v1.0.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Notch) |
-| **Pliw Thermal** | macOS 13.0+ | `v1.0.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-thermal/) | [GitHub](https://github.com/pakkawatkh/Pliw-Thermal) |
+| **Pliw Thermal** | macOS 13.0+ | `v1.0.1` | [DMG (2.1 MB)](https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-thermal/) | [GitHub](https://github.com/pakkawatkh/Pliw-Thermal) |
 | **Pliw Loader Extension** | Chrome / Brave / Edge | `v1.0.1` | [ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip) | [Website](https://pakkawatkh.github.io/public/pliw-loader-ext/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Scroll** | Chrome / Brave / Edge | `v1.2.3` | [ZIP (61 KB)](https://pakkawatkh.github.io/public/pliw-scroll/pliw-scroll-v1.2.3.zip) | [Website](https://pakkawatkh.github.io/public/pliw-scroll/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Geo** | Chrome / Brave / Edge | `v1.1.2` | [ZIP (32 KB)](https://pakkawatkh.github.io/public/pliw-geo/pliw-geo-v1.1.2.zip) | [Website](https://pakkawatkh.github.io/public/pliw-geo/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
@@ -45,7 +45,7 @@
 - **Overview:** Notch-anchored Express Finder, drag-and-drop File Shelf, AirDrop drop zone, and Photos grid browser with Thai/English UI and one-click auto-updates.
 - **Interactive Preview:** [Pliw Notch Preview](https://pakkawatkh.github.io/public/pliw-notch/#preview)
 
-### Pliw Thermal (`v1.0.0`)
+### Pliw Thermal (`v1.0.1`)
 - **Overview:** Native macOS Menu Bar thermal and fan monitor with Yeti mood status icon, live CPU/GPU/SSD/Battery SMC sensors, top CPU processes, and safe fan speed presets with auto-restore hooks.
 - **Interactive Preview:** [Pliw Thermal Preview](https://pakkawatkh.github.io/public/pliw-thermal/#preview)
 
