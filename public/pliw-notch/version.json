@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.1",
+  "latestVersion": "1.1.0",
   "releaseDate": "2026-12-24",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Stability overhaul: fix multi-file drop thread safety, eliminate Photos drag main-thread hangs via async file promises, prevent Drop Catcher and Notch Trigger flicker, isolate marquee selection from file dragging, lock docked panel alignment on resize, add live folder auto-refresh, and improve multi-display and fullscreen space tracking."
+  "releaseNotes": "Replace water droplet effects with horizontal left/right Notch Wings: subtle side wings on notch hover, automatic left (Drop Shelf) and right (AirDrop) notch wings whenever dragging files anywhere on screen, and a cleaner rounded frosted-glass panel."
 }
