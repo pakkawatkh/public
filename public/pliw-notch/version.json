@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.1.0",
+  "latestVersion": "1.1.1",
   "releaseDate": "2026-12-24",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Replace water droplet effects with horizontal left/right Notch Wings: subtle side wings on notch hover, automatic left (Drop Shelf) and right (AirDrop) notch wings whenever dragging files anywhere on screen, and a cleaner rounded frosted-glass panel."
+  "releaseNotes": "Remove hover wing overlay when resting cursor on the notch; keep the notch visually untouched until a file drag begins."
 }
