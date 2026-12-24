@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.0",
-  "releaseDate": "2026-12-09",
+  "latestVersion": "1.0.1",
+  "releaseDate": "2026-12-24",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Initial release: Notch-anchored Express Finder, drag-and-drop File Shelf, AirDrop drop zone, Photos grid browser, bilingual Thai/English UI, and one-click auto-updates."
+  "releaseNotes": "Stability overhaul: fix multi-file drop thread safety, eliminate Photos drag main-thread hangs via async file promises, prevent Drop Catcher and Notch Trigger flicker, isolate marquee selection from file dragging, lock docked panel alignment on resize, add live folder auto-refresh, and improve multi-display and fullscreen space tracking."
 }
