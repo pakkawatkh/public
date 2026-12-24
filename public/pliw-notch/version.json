@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.1.1",
+  "latestVersion": "1.1.2",
   "releaseDate": "2026-12-24",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Remove hover wing overlay when resting cursor on the notch; keep the notch visually untouched until a file drag begins."
+  "releaseNotes": "Make left/right drag Notch Wings compact and icon-only with true geometric width morphing, smoother spring expand/retract animations, and faster drag detection."
 }
