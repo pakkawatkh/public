@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.2.1",
+  "latestVersion": "1.2.2",
   "releaseDate": "2026-12-25",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Add radial quarter-circle arc fan-out animation shooting directly from both true bottom corners (Drop Shelf & AirDrop orbs on file drag, Express Finder & Shelf orbs on exact corner touch)."
+  "releaseNotes": "Show a single Express Finder orb when hovering at bottom corners and intercept corner clicks directly in-app so clicking a corner opens Express Finder immediately without triggering macOS wallpaper desktop reveal."
 }

@@ -15,7 +15,7 @@
 | **Pliw Face** | macOS 13.0+ | `v1.1.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
 | **Pliw Loader** | macOS 13.0+ | `v1.0.2` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
-| **Pliw Notch** | macOS 13.0+ | `v1.2.1` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Notch) |
+| **Pliw Notch** | macOS 13.0+ | `v1.2.2` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Notch) |
 | **Pliw Thermal** | macOS 13.0+ | `v1.0.1` | [DMG (2.1 MB)](https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-thermal/) | [GitHub](https://github.com/pakkawatkh/Pliw-Thermal) |
 | **Pliw Loader Extension** | Chrome / Brave / Edge | `v1.0.1` | [ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip) | [Website](https://pakkawatkh.github.io/public/pliw-loader-ext/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Scroll** | Chrome / Brave / Edge | `v1.2.3` | [ZIP (61 KB)](https://pakkawatkh.github.io/public/pliw-scroll/pliw-scroll-v1.2.3.zip) | [Website](https://pakkawatkh.github.io/public/pliw-scroll/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
@@ -41,7 +41,7 @@
 - **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip)).
 - **Interactive Preview:** [Pliw Loader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
-### Pliw Notch (`v1.2.1`)
+### Pliw Notch (`v1.2.2`)
 - **Overview:** Dual bottom-corner Express Finder, vertical Drop Shelf and AirDrop bars on both bottom-left and bottom-right corners (stacked above the Dock so Finder, Trash, and Mission Control are never obstructed), and Photos grid browser with Thai/English UI and one-click auto-updates.
 - **Interactive Preview:** [Pliw Notch Preview](https://pakkawatkh.github.io/public/pliw-notch/#preview)
 
