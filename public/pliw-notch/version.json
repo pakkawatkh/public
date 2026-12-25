@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.1.3",
+  "latestVersion": "1.2.0",
   "releaseDate": "2026-12-25",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Move the automatic icon-only Drop Shelf & AirDrop drag capsule to the bottom screen corner beside the Dock (configurable Bottom-Right or Bottom-Left) so dragging files never triggers top-edge macOS Mission Control."
+  "releaseNotes": "Retire top notch trigger and move Express Finder, Drop Shelf, and AirDrop to dual vertical bars on both bottom-left and bottom-right corners above the Dock—never covering Finder or Trash and never triggering Mission Control."
 }
