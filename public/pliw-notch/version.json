@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.1.2",
-  "releaseDate": "2026-12-24",
+  "latestVersion": "1.1.3",
+  "releaseDate": "2026-12-25",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Make left/right drag Notch Wings compact and icon-only with true geometric width morphing, smoother spring expand/retract animations, and faster drag detection."
+  "releaseNotes": "Move the automatic icon-only Drop Shelf & AirDrop drag capsule to the bottom screen corner beside the Dock (configurable Bottom-Right or Bottom-Left) so dragging files never triggers top-edge macOS Mission Control."
 }
