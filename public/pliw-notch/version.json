@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.2.0",
+  "latestVersion": "1.2.1",
   "releaseDate": "2026-12-25",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Retire top notch trigger and move Express Finder, Drop Shelf, and AirDrop to dual vertical bars on both bottom-left and bottom-right corners above the Dock—never covering Finder or Trash and never triggering Mission Control."
+  "releaseNotes": "Add radial quarter-circle arc fan-out animation shooting directly from both true bottom corners (Drop Shelf & AirDrop orbs on file drag, Express Finder & Shelf orbs on exact corner touch)."
 }
