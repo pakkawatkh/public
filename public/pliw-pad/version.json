@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.1.1",
-  "releaseDate": "2026-12-09",
+  "latestVersion": "2.2.0",
+  "releaseDate": "2026-12-27",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
-  "releaseNotes": "Standardized update manifest (releaseDate/pageUrl) and detached rollback updater.",
+  "releaseNotes": "Add trackpad Draw Gestures with customizable trigger keys, frameless transparent Bezier stroke overlay, forgiving closed-loop matching, force-activated app launching, custom text insertion, and screenshot-to-clipboard quick actions.",
   "publishedAt": "2026-12-09T02:35:00Z"
 }
