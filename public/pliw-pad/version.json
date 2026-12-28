@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.3.1",
+  "latestVersion": "2.3.2",
   "releaseDate": "2026-12-28",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
-  "releaseNotes": "Fix faint rectangular shadow artifact around the floating update toast by switching to native rounded NSPanel shadow clipping.",
+  "releaseNotes": "Intercept shortcut recording at the HID CGEventTap level so macOS system hotkeys are captured cleanly without triggering system actions.",
   "publishedAt": "2026-12-09T02:35:00Z"
 }
