@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.3.2",
+  "latestVersion": "2.4.0",
   "releaseDate": "2026-12-28",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
-  "releaseNotes": "Intercept shortcut recording at the HID CGEventTap level so macOS system hotkeys are captured cleanly without triggering system actions.",
+  "releaseNotes": "Expand multi-finger double-click and double-tap actions to support opening apps, built-in quick actions, custom keyboard shortcuts, and text snippet insertion.",
   "publishedAt": "2026-12-09T02:35:00Z"
 }
