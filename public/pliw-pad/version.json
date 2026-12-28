@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.3.0",
+  "latestVersion": "2.3.1",
   "releaseDate": "2026-12-28",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
-  "releaseNotes": "Add configurable multi-finger double-click and double-tap custom keyboard shortcut in Trackpad settings with adjustable double-click timing window.",
+  "releaseNotes": "Fix faint rectangular shadow artifact around the floating update toast by switching to native rounded NSPanel shadow clipping.",
   "publishedAt": "2026-12-09T02:35:00Z"
 }
