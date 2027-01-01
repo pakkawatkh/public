@@ -485,7 +485,7 @@ const APP_SPECS: StaticAppSpec[] = [
     seoTitle: 'Pliw Shelf — Corner Express Finder, File Shelf & AirDrop for macOS',
     seoDescription:
       'Native macOS utility putting an Express Finder, drag-and-drop File Shelf, AirDrop zone, and Photos browser right at your bottom screen corners.',
-    githubUrl: 'https://github.com/pakkawatkh/Pliw-Notch',
+    githubUrl: 'https://github.com/pakkawatkh/Pliw-Shelf',
     iconRelPath: 'pliw-notch/assets/icon.png',
     bundleOrFolderName: 'Pliw Shelf.app',
     theme: {
