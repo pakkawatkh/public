@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.4.0",
-  "releaseDate": "2026-12-28",
+  "latestVersion": "2.4.1",
+  "releaseDate": "2027-01-01",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
-  "releaseNotes": "Expand multi-finger double-click and double-tap actions to support opening apps, built-in quick actions, custom keyboard shortcuts, and text snippet insertion.",
-  "publishedAt": "2026-12-09T02:35:00Z"
+  "releaseNotes": "Added 'Toggle Pliw Shelf' quick action for Draw Gestures and multi-finger double-click so you can draw a shortcut to open or close Pliw Shelf directly.",
+  "publishedAt": "2027-01-01T03:28:00Z"
 }

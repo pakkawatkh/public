@@ -10,12 +10,12 @@
 | App / Extension | Platform | Latest Version | Download | Live Page | Source Code |
 | :--- | :--- | :---: | :--- | :--- | :--- |
 | **Monkey Tools** | macOS 13.0+ | `v2.3.8` | [DMG (1.8 MB)](https://pakkawatkh.github.io/public/monkey-tools/monkey-tools-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/monkey-tools/) | [GitHub](https://github.com/pakkawatkh/Monkey-Tools) |
-| **Pliw Pad** | macOS 13.0+ | `v2.4.0` | [DMG (2.0 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
+| **Pliw Pad** | macOS 13.0+ | `v2.4.1` | [DMG (2.0 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
 | **Pliw Collage** | macOS 13.0+ | `v3.2.0` | [DMG (1.6 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
 | **Pliw Face** | macOS 13.0+ | `v1.1.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
 | **Pliw Loader** | macOS 13.0+ | `v1.0.2` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
-| **Pliw Shelf** | macOS 13.0+ | `v1.3.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Shelf) |
+| **Pliw Shelf** | macOS 13.0+ | `v1.3.1` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Shelf) |
 | **Pliw Thermal** | macOS 13.0+ | `v1.0.1` | [DMG (2.1 MB)](https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-thermal/) | [GitHub](https://github.com/pakkawatkh/Pliw-Thermal) |
 | **Pliw Loader Extension** | Chrome / Brave / Edge | `v1.0.1` | [ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip) | [Website](https://pakkawatkh.github.io/public/pliw-loader-ext/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Scroll** | Chrome / Brave / Edge | `v1.2.3` | [ZIP (61 KB)](https://pakkawatkh.github.io/public/pliw-scroll/pliw-scroll-v1.2.3.zip) | [Website](https://pakkawatkh.github.io/public/pliw-scroll/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
@@ -41,7 +41,7 @@
 - **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip)).
 - **Interactive Preview:** [Pliw Loader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
-### Pliw Shelf (`v1.3.0`)
+### Pliw Shelf (`v1.3.1`)
 - **Overview:** Dual bottom-corner Express Finder, vertical Drop Shelf and AirDrop bars on both bottom-left and bottom-right corners (stacked above the Dock so Finder, Trash, and Mission Control are never obstructed), auto-retract on drag-out, and Photos grid browser with Thai/English UI and one-click auto-updates.
 - **Interactive Preview:** [Pliw Shelf Preview](https://pakkawatkh.github.io/public/pliw-notch/#preview)
 
@@ -49,7 +49,7 @@
 - **Overview:** Native macOS Menu Bar thermal and fan monitor with Yeti mood status icon, live CPU/GPU/SSD/Battery SMC sensors, top CPU processes, and safe fan speed presets with auto-restore hooks.
 - **Interactive Preview:** [Pliw Thermal Preview](https://pakkawatkh.github.io/public/pliw-thermal/#preview)
 
-### Pliw Pad (`v2.4.0`)
+### Pliw Pad (`v2.4.1`)
 - **Overview:** 4-edge MacBook trackpad sliders with independent 1- and 2-finger controls, trackpad Draw Gestures with customizable trigger keys and a frameless transparent stroke overlay (open apps, quick actions including screenshot-to-clipboard, custom shortcuts, and text insertion), edge palm rejection with typing cooldown, continuous cursor lock, multi-finger middle-click, middle-drag, and double-click actions (open apps, quick actions, custom shortcuts, and text insertion), browser autoscroll, Thai/English UI, and one-click auto-updates.
 - **Interactive Preview:** [Pliw Pad Preview](https://pakkawatkh.github.io/public/pliw-pad/#preview)
 

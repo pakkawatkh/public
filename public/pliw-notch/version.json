@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.3.0",
+  "latestVersion": "1.3.1",
   "releaseDate": "2027-01-01",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-notch/pliw-notch.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-notch/",
-  "releaseNotes": "Renamed from Pliw Notch to Pliw Shelf to match the bottom-corner design, and added smooth auto-retract when dragging files, shelf items, or photos outside the panel (popping back out once the drag finishes)."
+  "releaseNotes": "Raised the corner-launched panel higher above the macOS Dock (including Auto-Hide Dock) and added support for toggling Pliw Shelf directly from Pliw Pad draw gestures."
 }
