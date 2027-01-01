@@ -13,7 +13,7 @@
 | **Pliw Pad** | macOS 13.0+ | `v2.5.0` | [DMG (2.0 MB)](https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-pad/) | [GitHub](https://github.com/pakkawatkh/Pliw-Pad) |
 | **Pliw Collage** | macOS 13.0+ | `v3.2.0` | [DMG (1.6 MB)](https://pakkawatkh.github.io/public/pliw-collage/pliw-collage-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-collage/) | [GitHub](https://github.com/pakkawatkh/Pliw-Collage) |
 | **Pliw Face** | macOS 13.0+ | `v1.1.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
-| **Pliw Mix** | macOS 14.2+ | `v1.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
+| **Pliw Mix** | macOS 14.2+ | `v1.1.1` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
 | **Pliw Loader** | macOS 13.0+ | `v1.0.2` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
 | **Pliw Shelf** | macOS 13.0+ | `v1.3.1` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Shelf) |
 | **Pliw Thermal** | macOS 13.0+ | `v1.0.1` | [DMG (2.1 MB)](https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-thermal/) | [GitHub](https://github.com/pakkawatkh/Pliw-Thermal) |
@@ -33,7 +33,7 @@
 - **Overview:** On-device macOS Face Unlock with 17-angle circular enrollment, anti-spoofing liveness modes, and Dynamic Island / Notch Wings Lock Screen HUD.
 - **Interactive Preview:** [Pliw Face HUD Preview](https://pakkawatkh.github.io/public/pliw-face/#preview)
 
-### Pliw Mix (`v1.1.0`)
+### Pliw Mix (`v1.1.1`)
 - **Overview:** Native macOS 14.2+ Menu Bar per-app audio mixer with volume control, mute, per-app output routing via Core Audio Process Taps, and automatic browser helper grouping.
 - **Interactive Preview:** [Pliw Mix Audio Mixer Preview](https://pakkawatkh.github.io/public/pliw-mix/#preview)
 
