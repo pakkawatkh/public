@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.4.1",
+  "latestVersion": "2.5.0",
   "releaseDate": "2027-01-01",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-pad/pliw-pad.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-pad/",
-  "releaseNotes": "Added 'Toggle Pliw Shelf' quick action for Draw Gestures and multi-finger double-click so you can draw a shortcut to open or close Pliw Shelf directly.",
-  "publishedAt": "2027-01-01T03:28:00Z"
+  "releaseNotes": "Multi-finger Trackpad Draw Gestures: bind 1, 2, or 3 fingers to draw the same shapes for different actions, with staggered finger landing/lift handling, finger-count badges and filter in Settings, and color-coded overlay feedback.",
+  "publishedAt": "2027-01-01T03:35:00Z"
 }
