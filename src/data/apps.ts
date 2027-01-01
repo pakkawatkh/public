@@ -475,19 +475,19 @@ const APP_SPECS: StaticAppSpec[] = [
   },
   {
     slug: 'pliw-notch',
-    name: 'Pliw Notch',
+    name: 'Pliw Shelf',
     category: 'app',
     platformLabel: 'macOS 13.0+',
     compatibilityPill: 'macOS 13.0+ · Apple Silicon & Intel',
     footerPlatform: 'macOS 13.0+',
     description:
-      'Notch-anchored Express Finder, drag-and-drop File Shelf, AirDrop drop zone, and Photos grid browser right below your MacBook notch.',
-    seoTitle: 'Pliw Notch — Express Finder, File Shelf & AirDrop in the MacBook Notch',
+      'Corner-launched Express Finder, drag-and-drop File Shelf, AirDrop drop zone, and Photos browser with auto-retract on drag-out.',
+    seoTitle: 'Pliw Shelf — Corner Express Finder, File Shelf & AirDrop for macOS',
     seoDescription:
-      'Native macOS utility anchoring an Express Finder, drag-and-drop File Shelf, AirDrop zone, and Photos grid directly under the MacBook notch.',
+      'Native macOS utility putting an Express Finder, drag-and-drop File Shelf, AirDrop zone, and Photos browser right at your bottom screen corners.',
     githubUrl: 'https://github.com/pakkawatkh/Pliw-Notch',
     iconRelPath: 'pliw-notch/assets/icon.png',
-    bundleOrFolderName: 'Pliw Notch.app',
+    bundleOrFolderName: 'Pliw Shelf.app',
     theme: {
       accent: '#6366f1',
       accent2: '#4f46e5',
@@ -500,16 +500,16 @@ const APP_SPECS: StaticAppSpec[] = [
     },
     buildQuickInstall: (downloadFilename) => ({
       packageLabel: downloadFilename,
-      bundleOrFolderName: 'Pliw Notch.app',
-      gatekeeperCommand: 'xattr -cr "/Applications/Pliw Notch.app"',
+      bundleOrFolderName: 'Pliw Shelf.app',
+      gatekeeperCommand: 'xattr -cr "/Applications/Pliw Shelf.app"',
       requiresAccessibility: false,
       steps: [
-        { text: `Open ${downloadFilename} and drag Pliw Notch.app to Applications.` },
+        { text: `Open ${downloadFilename} and drag Pliw Shelf.app to Applications.` },
         {
           text: 'If blocked by Gatekeeper, allow in System Settings → Privacy & Security or run:',
-          terminalCommand: 'xattr -cr "/Applications/Pliw Notch.app"',
+          terminalCommand: 'xattr -cr "/Applications/Pliw Shelf.app"',
         },
-        { text: 'Click or hover the MacBook notch to open Express Finder, File Shelf, or Photos.' },
+        { text: 'Click a bottom screen corner or drag files to open Express Finder, Drop Shelf, or Photos.' },
       ],
     }),
   },

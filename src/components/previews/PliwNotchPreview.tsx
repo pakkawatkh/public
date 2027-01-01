@@ -71,7 +71,7 @@ export function PliwNotchPreview({ mode = 'full' }: PliwNotchPreviewProps) {
             ))}
           </div>
           <span style={{ fontSize: 10.5, color: 'rgba(148,163,184,0.85)', fontWeight: 600 }}>
-            Pliw Notch
+            Pliw Shelf
           </span>
         </div>
 

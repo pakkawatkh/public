@@ -15,7 +15,7 @@
 | **Pliw Face** | macOS 13.0+ | `v1.1.0` | [DMG (8.0 MB)](https://pakkawatkh.github.io/public/pliw-face/pliw-face-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-face/) | [GitHub](https://github.com/pakkawatkh/Pliw-Face) |
 | **Pliw Mix** | macOS 14.2+ | `v1.1.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-mix/pliw-mix-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-mix/) | [GitHub](https://github.com/pakkawatkh/Pliw-Mix) |
 | **Pliw Loader** | macOS 13.0+ | `v1.0.2` | [DMG (38 MB)](https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-loader/) | [GitHub](https://github.com/pakkawatkh/Pliw-Loader) |
-| **Pliw Notch** | macOS 13.0+ | `v1.2.3` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Notch) |
+| **Pliw Shelf** | macOS 13.0+ | `v1.3.0` | [DMG (1.9 MB)](https://pakkawatkh.github.io/public/pliw-notch/pliw-notch-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-notch/) | [GitHub](https://github.com/pakkawatkh/Pliw-Notch) |
 | **Pliw Thermal** | macOS 13.0+ | `v1.0.1` | [DMG (2.1 MB)](https://pakkawatkh.github.io/public/pliw-thermal/pliw-thermal-Installer.dmg) | [Website](https://pakkawatkh.github.io/public/pliw-thermal/) | [GitHub](https://github.com/pakkawatkh/Pliw-Thermal) |
 | **Pliw Loader Extension** | Chrome / Brave / Edge | `v1.0.1` | [ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip) | [Website](https://pakkawatkh.github.io/public/pliw-loader-ext/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
 | **Pliw Scroll** | Chrome / Brave / Edge | `v1.2.3` | [ZIP (61 KB)](https://pakkawatkh.github.io/public/pliw-scroll/pliw-scroll-v1.2.3.zip) | [Website](https://pakkawatkh.github.io/public/pliw-scroll/) | [GitHub](https://github.com/pakkawatkh/Pliw-Extension) |
@@ -41,9 +41,9 @@
 - **Overview:** Native macOS high-speed download manager with 1–16 segment HTTP acceleration, pause/resume recovery, built-in 4K video and MP3 extraction, video preview card grid, live speed Menu Bar popover, and a companion Chromium MV3 extension ([Extension ZIP (41 KB)](https://pakkawatkh.github.io/public/pliw-loader-ext/pliw-loader-ext-v1.0.1.zip)).
 - **Interactive Preview:** [Pliw Loader Preview](https://pakkawatkh.github.io/public/pliw-loader/#preview)
 
-### Pliw Notch (`v1.2.3`)
-- **Overview:** Dual bottom-corner Express Finder, vertical Drop Shelf and AirDrop bars on both bottom-left and bottom-right corners (stacked above the Dock so Finder, Trash, and Mission Control are never obstructed), and Photos grid browser with Thai/English UI and one-click auto-updates.
-- **Interactive Preview:** [Pliw Notch Preview](https://pakkawatkh.github.io/public/pliw-notch/#preview)
+### Pliw Shelf (`v1.3.0`)
+- **Overview:** Dual bottom-corner Express Finder, vertical Drop Shelf and AirDrop bars on both bottom-left and bottom-right corners (stacked above the Dock so Finder, Trash, and Mission Control are never obstructed), auto-retract on drag-out, and Photos grid browser with Thai/English UI and one-click auto-updates.
+- **Interactive Preview:** [Pliw Shelf Preview](https://pakkawatkh.github.io/public/pliw-notch/#preview)
 
 ### Pliw Thermal (`v1.0.1`)
 - **Overview:** Native macOS Menu Bar thermal and fan monitor with Yeti mood status icon, live CPU/GPU/SSD/Battery SMC sensors, top CPU processes, and safe fan speed presets with auto-restore hooks.
@@ -65,9 +65,9 @@
 
 ## Installation Guide
 
-### macOS Native Apps (`Monkey Tools`, `Pliw Pad`, `Pliw Collage`, `Pliw Face`, `Pliw Mix`, `Pliw Loader`, `Pliw Notch`, `Pliw Thermal`)
+### macOS Native Apps (`Monkey Tools`, `Pliw Pad`, `Pliw Collage`, `Pliw Face`, `Pliw Mix`, `Pliw Loader`, `Pliw Shelf`, `Pliw Thermal`)
 1. Download the `.dmg` installer from the table above and open it.
-2. Drag the app bundle into your **Applications** folder (`monkey-tools.app`, `Pliw Pad.app`, `Pliw Collage.app`, `Pliw Face.app`, `Pliw Mix.app`, `PliwLoader.app`, `Pliw Notch.app`, or `Pliw Thermal.app`).
+2. Drag the app bundle into your **Applications** folder (`monkey-tools.app`, `Pliw Pad.app`, `Pliw Collage.app`, `Pliw Face.app`, `Pliw Mix.app`, `PliwLoader.app`, `Pliw Shelf.app`, or `Pliw Thermal.app`).
 3. **First-time Gatekeeper unblock:** If macOS reports that the developer cannot be verified, allow the app in **System Settings → Privacy & Security → Open Anyway**, or run the corresponding command in Terminal:
    ```bash
    xattr -cr "/Applications/monkey-tools.app"
@@ -76,7 +76,7 @@
    xattr -cr "/Applications/Pliw Face.app"
    xattr -cr "/Applications/Pliw Mix.app"
    xattr -cr "/Applications/PliwLoader.app"
-   xattr -cr "/Applications/Pliw Notch.app"
+   xattr -cr "/Applications/Pliw Shelf.app"
    xattr -cr "/Applications/Pliw Thermal.app"
    ```
 4. **Accessibility Permission** *(required for `Monkey Tools`, `Pliw Pad`, and `Pliw Face`)*:
