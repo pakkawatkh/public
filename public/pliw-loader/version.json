@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.0.2",
-  "releaseDate": "2026-12-09",
+  "latestVersion": "1.0.3",
+  "releaseDate": "2027-01-02",
   "downloadUrl": "https://pakkawatkh.github.io/public/pliw-loader/PliwLoader-Installer.dmg",
   "zipUrl": "https://pakkawatkh.github.io/public/pliw-loader/PliwLoader.zip",
   "pageUrl": "https://pakkawatkh.github.io/public/pliw-loader/",
-  "releaseNotes": "Fixed zipUrl manifest decoding, detached rollback updater, and bilingual status messages."
+  "releaseNotes": "Added native disguised HLS segment downloader (strips fake WebP/PNG headers before MPEG-TS sync byte) with concurrent resumable downloads."
 }
